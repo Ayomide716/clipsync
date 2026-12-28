@@ -314,7 +314,7 @@ class ClipSyncApp(tk.Tk):
                    command=self.on_unpair).pack(side="left", padx=8)
         ttk.Button(row, text="Open dashboard help", style="Ghost.TButton",
                    command=lambda: webbrowser.open(
-                       "https://ayomide716.github.io/Testing_Fable/")
+                       "https://ayomide716.github.io/clipsync/")
                    ).pack(side="right")
 
         self._schedule_roster()
